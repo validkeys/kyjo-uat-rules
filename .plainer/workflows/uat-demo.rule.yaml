@@ -1,0 +1,8 @@
+name: uat-repo-rule
+applies:
+  - everywhere
+directive: linked repo rule reaches activations.
+enforcement: preamble
+scope: project
+provenance:
+  origin: manual
